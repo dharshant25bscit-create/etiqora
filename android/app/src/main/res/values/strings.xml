@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Etiqora</string>
+    <string name="title_activity_main">Etiqora</string>
+    <string name="package_name">com.etiqora.app</string>
+    <string name="custom_url_scheme">com.etiqora.app</string>
+</resources>
